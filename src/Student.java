@@ -14,7 +14,7 @@ public class Student extends Person{
         return gpa;
     }
 
-    public void setGpa(){
+    public void setGpa(double gpa){
         this.gpa = gpa;
     }
 
